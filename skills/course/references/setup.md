@@ -29,7 +29,8 @@ Once you have the answers, **write `MISSION.md`** (upstream format plus `## Star
 
 Use the [CURRICULUM.md format](formats.md#curriculummd), filling in the `Practice:` line by the rules in step 4. Requirements:
 
-- 5–12 modules. A module is 1–3 lessons plus its practice. More than 12 means the scope is too big; cut it with the user.
+- 5–12 modules. A module is 1–3 lessons plus its practice. More than 12 means the scope is too big; cut it with the user. A narrow topic (one technique, one protocol feature) should land near 5–7.
+- **Relevance check before showing the list.** For each module ask: would this learner do this practice at work, in their stack, with their usual libraries? Is it padding: a split that could merge, or a hand-built stand-in for a standard tool? Fix the plan first. Don't wait for the learner to ask "is this relevant to me?"
 - Every module has a concrete [checkpoint](formats.md#checkpoint).
 - Module 1 gives a visible win within 30 minutes.
 - **Coverage table:** every item from the derive step maps to a module, or is marked skipped with a reason. An unmapped row is a bug.
